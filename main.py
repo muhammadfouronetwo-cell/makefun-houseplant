@@ -3,7 +3,11 @@
 
 import os
 
-ENTRY = '★★☆☆☆ — waters me like a rumor: rarely, dramatically, and only after apologizing to the fern, which, for the record, is plastic.'
+ENTRY = (
+    "★★☆☆☆ — waters me like a rumor: rarely, dramatically, and only "
+    "after apologizing to the fern, which, for the record, is plastic. "
+    "Would not photosynthesize again."
+)
 
 
 def main() -> None:
